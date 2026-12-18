@@ -127,7 +127,22 @@ Ajustes feitos durante a construção:
   inventaria números.
 - **Servidor MCP próprio**, além do chat web, com o mesmo núcleo de regras.
 
-[PREENCHER: ajustes feitos depois da primeira versão]
+Ajustes feitos depois da primeira versão:
+- **Interface revisada no navegador**, no desktop e no celular: o aviso de dados
+  fictícios passou a ocupar toda a largura da tela, e o botão "Nova conversa"
+  deixou de quebrar linha no celular.
+- **MCP da Plaid corrigido:** o `mcp-server-plaid` não conectava
+  (`CONNECTION_CLOSED`) porque a versão nova da biblioteca `plaid-python` (48)
+  mudou a estrutura de módulos (`No module named 'plaid.api'`). Fixei
+  `--with plaid-python==47.0.0` no comando do `uvx` e documentei o erro e a
+  correção em [docs/mcp-setup.md](docs/mcp-setup.md).
+- **Instituição do Item confirmada:** a consulta à Plaid Sandbox retornou
+  `ins_109508` (First Platypus Bank), detalhe que o guia da aula deixava pendente.
+- **Evidências reais:** prints do app, da Pluggy, da Plaid e do MCP próprio,
+  gerados a partir de consultas executadas de fato, sem chaves nem tokens
+  (ver seção 8).
+- **Publicação contínua:** app no GitHub Pages, com um workflow que roda os
+  testes e publica um novo build a cada push na `main`.
 
 ## 5. Melhoria escolhida: gasto por categoria
 
