@@ -1,8 +1,7 @@
 # Texto para o campo "Descrição" da entrega na DIO
 
-> Copie o bloco abaixo. Antes de enviar, revise os trechos marcados com
-> **[AJUSTAR APÓS EXECUTAR]**: eles dependem de etapas manuais (consultas à
-> Pluggy e à Plaid, prints e publicação) que precisam ter sido feitas de verdade.
+> Copie o bloco abaixo para o campo "Descrição" da entrega. No campo de link,
+> envie o endereço do **repositório**, não o do app.
 
 ---
 
@@ -51,4 +50,5 @@ só no servidor e consentimento do cliente) documentado no README.
 Nenhuma delas aparece nos prints.
 O app não faz login nem chama APIs externas.
 
-App publicado: [AJUSTAR APÓS EXECUTAR: endereço do app]
+App publicado: https://acedraz.github.io/ecommerce-financial-agent-mcp/
+Repositório: https://github.com/acedraz/ecommerce-financial-agent-mcp

@@ -4,7 +4,7 @@
 Projeto do desafio do bootcamp **Bradesco – Agentes de IA do Zero à Prática** (DIO).
 Autor: **Aislan Cedraz**.
 
-- App publicado: [PREENCHER: endereço do app publicado]
+- App publicado: **<https://acedraz.github.io/ecommerce-financial-agent-mcp/>** (GitHub Pages, atualizado automaticamente a cada push na `main` pelo workflow [deploy-pages.yml](.github/workflows/deploy-pages.yml), que também roda os testes)
 - Repositório: `ecommerce-financial-agent-mcp`
 
 > ⚠️ **Dados fictícios de demonstração — nenhum dado bancário real é acessado.**
