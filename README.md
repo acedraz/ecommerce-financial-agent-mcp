@@ -100,7 +100,7 @@ O passo a passo completo está em **[docs/mcp-setup.md](docs/mcp-setup.md)**. Em
 
 ## 4. Especificação e ajustes
 
-**Ferramenta usada:** A especificação completa e as ferramentas, no formato
+**Ferramenta usada:** A especificação completa e as ferramentas usadas, no formato
 do guia (páginas 25 a 28) adaptada ao cenário do checkout, está em
 **[docs/especificacao.md](docs/especificacao.md)**. Ela também pode ser colada
 no Lovable para gerar uma versão equivalente.

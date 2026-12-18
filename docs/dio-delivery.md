@@ -1,9 +1,4 @@
-# Texto para o campo "Descrição" da entrega na DIO
-
-> Copie o bloco abaixo para o campo "Descrição" da entrega. No campo de link,
-> envie o endereço do **repositório**, não o do app.
-
----
+# Descrição da entrega na DIO
 
 **Assistente Financeiro no Checkout: levando o banco para onde o cliente já está**
 

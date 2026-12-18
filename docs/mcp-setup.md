@@ -127,7 +127,6 @@ o grupo se chama `Transaction` (singular).
    negativo significa entrada. Em cartões e empréstimos, o saldo é **dívida**,
    não dinheiro disponível.
 5. Prints esperados: `prints/plaid-tabelas-1.png`, `prints/plaid-tabelas-2.png`
-   *(a salvar pelo autor, conferindo que nenhuma chave aparece)*.
 
 Erros comuns: `CONNECTION_CLOSED` (veja a correção de versão acima); `command not found: uv` (instale e reabra o terminal); servidor
 sem ferramentas (reinicie a ferramenta); `PRODUCT_NOT_READY` (aguarde e tente
