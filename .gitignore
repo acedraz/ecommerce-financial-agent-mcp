@@ -1,0 +1,19 @@
+# Material local do desafio (não versionar)
+tmp/
+
+# Dependências e builds
+node_modules/
+dist/
+dist-mcp/
+coverage/
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Sistema / editores
+.DS_Store
+*.log
+.vscode/
+.idea/
